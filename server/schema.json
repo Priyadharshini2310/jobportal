@@ -1,0 +1,70 @@
+[
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "company_id"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "company_name"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "company_size"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "created_at"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "description"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "founded_year"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "headquarters_location"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "industry"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "is_verified"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "logo_url"
+  },
+  {
+    "TABLE_NAME": "companies",
+    "COLUMN_NAME": "website"
+  },
+  {
+    "TABLE_NAME": "employers",
+    "COLUMN_NAME": "company_id"
+  },
+  {
+    "TABLE_NAME": "employers",
+    "COLUMN_NAME": "department"
+  },
+  {
+    "TABLE_NAME": "employers",
+    "COLUMN_NAME": "employer_id"
+  },
+  {
+    "TABLE_NAME": "employers",
+    "COLUMN_NAME": "is_verified"
+  },
+  {
+    "TABLE_NAME": "employers",
+    "COLUMN_NAME": "job_title"
+  },
+  {
+    "TABLE_NAME": "employers",
+    "COLUMN_NAME": "user_id"
+  }
+]

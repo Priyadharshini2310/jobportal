@@ -1,0 +1,4 @@
+--- CONNECT 1 to 2 ---
+{"success":true,"message":"Connection request sent!"}
+--- PREVIOUSLY PENDING ---
+[{"user_id":1,"first_name":"System","last_name":"Admin","user_type":"admin"}]

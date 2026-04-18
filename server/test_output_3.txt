@@ -1,0 +1,7 @@
+USERS: [{"low":3,"high":0},"3","12","2","1"]
+EDGES:
+3 -> PENDING -> 12
+3 -> ACCEPTED -> 2
+2 -> ACCEPTED -> 3
+2 -> ACCEPTED -> 1
+1 -> ACCEPTED -> 2
